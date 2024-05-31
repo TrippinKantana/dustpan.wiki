@@ -1,0 +1,1 @@
+Dustpan is a simple Python script designed to help keep your Downloads folder tidy by automatically moving files to the Recycle Bin. This script can be especially useful for users who frequently download files but forget to clean up their Downloads folder afterward.
