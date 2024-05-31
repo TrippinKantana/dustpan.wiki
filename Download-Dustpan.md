@@ -8,19 +8,19 @@ Dustpan is a simple Python script designed to help keep your Downloads folder ti
 
 # How to Use
 
-1. Clone the Repository: Clone the Dustpan repository to your local machine using the following command
+1. Clone the Dustpan repository to your local machine using the following command
 
 `git clone https://github.com/trippinkantana/dustpan.git`
 
-2. Navigate to the Directory: Change your current directory to the Dustpan directory
+2. Change your current directory to the Dustpan directory
 
 `cd dustpan`
 
-3. Run the Script: Execute the script using Python
+3. Run the Script
 
 `dustpan.py`
 
-4. Sit Back and Relax: Dustpan will scan your Downloads folder and move files with allowed file extensions to the Recycle Bin. Once the cleanup is complete, you'll see a message indicating that the cleanup is finished.
+4. Dustpan will scan your Downloads folder and move files with allowed file extensions to the Recycle Bin. Once the cleanup is complete, you'll see a message indicating that the cleanup is finished.
 
 # Customization
 
